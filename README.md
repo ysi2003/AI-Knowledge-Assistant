@@ -136,4 +136,3 @@ Naveen Kumar
 
 PGDM (Finance & Analytics)
 
-Pune Institute of Business Management
